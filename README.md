@@ -1,6 +1,6 @@
 # Business World
 
-![3D map of the United States with city markers and the business overlay](docs/screenshots/map.jpg)
+![World map zoomed in on Boise, with nearby cities and the map toolbar](docs/screenshots/map.jpg)
 
 A business simulation game set on a 3D map of the United States. Start as a
 broke newcomer, learn how real businesses work across 16 levels, then build
